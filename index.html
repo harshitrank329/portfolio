@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harshit Rank | Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --accent: #38bdf8;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        /* --- Hero Section --- */
+        header {
+            margin-bottom: 4rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid #334155;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(to right, #fff, var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--accent);
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+        }
+
+        .bio {
+            color: var(--text-muted);
+            max-width: 700px;
+            font-size: 1.05rem;
+        }
+
+        /* --- Sections Layout --- */
+        section {
+            margin-bottom: 4rem;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        h2::after {
+            content: '';
+            flex-grow: 1;
+            height: 1px;
+            background: #334155;
+            margin-left: 1rem;
+        }
+
+        /* --- Projects Grid --- */
+        .project-card {
+            background-color: var(--card-bg);
+            border: 1px solid #334155;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-2px);
+            border-color: var(--accent);
+        }
+
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 0.5rem;
+        }
+
+        .project-title {
+            font-size: 1.3rem;
+            color: #fff;
+        }
+
+        .project-tags {
+            margin: 1rem 0;
+        }
+
+        .tag {
+            background: #334155;
+            color: var(--accent);
+            font-size: 0.8rem;
+            padding: 0.25rem 0.6rem;
+            border-radius: 4px;
+            margin-right: 0.5rem;
+            font-weight: 600;
+        }
+
+        .project-details {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-top: 0.5rem;
+        }
+
+        /* --- Skills Grid Table --- */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .skill-category {
+            background: rgba(30, 41, 59, 0.5);
+            border: 1px solid #334155;
+            padding: 1.2rem;
+            border-radius: 6px;
+        }
+
+        .skill-category h3 {
+            color: var(--accent);
+            font-size: 1.1rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .skill-list {
+            list-style: none;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .skill-list li {
+            margin-bottom: 0.4rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .skill-list li::before {
+            content: "→";
+            color: var(--accent);
+            margin-right: 0.5rem;
+        }
+
+        /* --- Contact Footer --- */
+        .contact-links {
+            display: flex;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .btn {
+            color: var(--text-main);
+            text-decoration: none;
+            font-weight: 600;
+            border-bottom: 2px solid transparent;
+            transition: border-color 0.2s;
+        }
+
+        .btn:hover {
+            color: var(--accent);
+            border-color: var(--accent);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- HERO SECTION -->
+        <header>
+            <h1>Harshit Rank</h1>
+            <div class="subtitle">Python Developer & UI/UX Designer</div>
+            <p class="bio">
+                I bridge the gap between complex back-end logic and intuitive user experiences. 
+                Specializing in Python application development and human-centered systems, I build intelligent digital solutions that balance robust architecture with visual precision.
+            </p>
+        </header>
+
+        <!-- FEATURED PROJECTS -->
+        <section id="projects">
+            <h2>Featured Projects</h2>
+
+            <!-- Project 1 -->
+            <div class="project-card">
+                <div class="project-header">
+                    <div class="project-title">NIMU AI — Desktop Intelligent Assistant</div>
+                </div>
+                <div class="project-tags">
+                    <span class="tag">Python</span>
+                    <span class="tag">OpenCV</span>
+                    <span class="tag">Eel Framework</span>
+                    <span class="tag">Gemini API</span>
+                </div>
+                <p class="project-details">
+                    An asynchronous desktop automation system pairing a modern HTML5 frontend with a native Python ecosystem. Features local facial recognition security pipelines alongside contextual generative AI voice capabilities.
+                </p>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card">
+                <div class="project-header">
+                    <div class="project-title">Interface Fragmentation Analysis System</div>
+                </div>
+                <div class="project-tags">
+                    <span class="tag">Data Science</span>
+                    <span class="tag">Streamlit</span>
+                    <span class="tag">UI/UX Research</span>
+                </div>
+                <p class="project-details">
+                    An interactive metrics dashboard application assessing usability scaling metrics across adaptive screen states, visualizing layout stability and structural break points dynamically.
+                </p>
+            </div>
+        </section>
+
+        <!-- TOOLKIT GRID -->
+        <section id="skills">
+            <h2>Core Toolkit</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Back-End & Dev</h3>
+                    <ul class="skill-list">
+                        <li>Python (Modular Design)</li>
+                        <li>Django Web Application Architecture</li>
+                        <li>Isolated Virtual Environments (`venv`)</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>AI & Data Pipelines</h3>
+                    <ul class="skill-list">
+                        <li>OpenCV (LBPH Biometrics)</li>
+                        <li>Linear Regression Models</li>
+                        <li>Contextual API Integrations</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>UI/UX & Graphics</h3>
+                    <ul class="skill-list">
+                        <li>Human-Centered Layout Wireframes</li>
+                        <li>Figma & Canva Visual Styling</li>
+                        <li>Dynamic State UI Architecture</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT INTERACTION -->
+        <section id="contact">
+            <h2>Get In Touch</h2>
+            <div class="contact-links">
+                <a href="mailto:harshitrank329@gmail.com" class="btn">Email Me</a>
+                <a href="#" class="btn" target="_blank">GitHub Profile</a>
+                <a href="#" class="btn" target="_blank">LinkedIn</a>
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>
