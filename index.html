@@ -6,13 +6,13 @@
     <title>Harshit Rank | Portfolio</title>
     <style>
         :root {
-            --bg-deep: #0b0f19;
-            --bg-card: #131c2e;
-            --border-color: #22314d;
-            --accent-cyan: #38bdf8;
-            --accent-green: #34d399;
-            --text-primary: #f8fafc;
-            --text-secondary: #94a3b8;
+            --bg-deep: #f8fafc; /* light page background */
+            --bg-card: #ffffff; /* card background */
+            --border-color: #e6eef7; /* light border */
+            --accent-cyan: #0284c7; /* stronger cyan for links */
+            --accent-green: #10b981; /* green accent */
+            --text-primary: #0f172a; /* dark primary text */
+            --text-secondary: #475569; /* muted text */
         }
 
         * {
@@ -30,21 +30,21 @@
         }
 
         .portfolio-wrapper {
-            max-width: 850px;
+            max-width: 900px;
             margin: 0 auto;
         }
 
         /* --- Profile Header --- */
         header {
-            margin-bottom: 4rem;
+            margin-bottom: 3.5rem;
             border-bottom: 1px solid var(--border-color);
-            padding-bottom: 2.5rem;
+            padding-bottom: 2rem;
         }
 
         .gh-badge {
             display: inline-flex;
             align-items: center;
-            background: rgba(56, 189, 248, 0.1);
+            background: rgba(2, 132, 199, 0.08);
             color: var(--accent-cyan);
             padding: 0.35rem 0.75rem;
             border-radius: 20px;
@@ -52,39 +52,39 @@
             font-weight: 600;
             text-decoration: none;
             margin-bottom: 1rem;
-            border: 1px solid rgba(56, 189, 248, 0.2);
+            border: 1px solid rgba(2, 132, 199, 0.12);
         }
 
         h1 {
-            font-size: 2.75rem;
-            letter-spacing: -0.05em;
-            margin-bottom: 0.5rem;
+            font-size: 2.25rem;
+            letter-spacing: -0.02em;
+            margin-bottom: 0.4rem;
         }
 
         .tagline {
-            font-size: 1.25rem;
+            font-size: 1.05rem;
             color: var(--accent-cyan);
-            font-weight: 500;
-            margin-bottom: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
         }
 
         .about-text {
             color: var(--text-secondary);
-            font-size: 1.05rem;
-            max-width: 720px;
+            font-size: 1rem;
+            max-width: 780px;
         }
 
         /* --- Section Defaults --- */
         section {
-            margin-bottom: 4rem;
+            margin-bottom: 3.5rem;
         }
 
         h2 {
-            font-size: 1.5rem;
+            font-size: 1.25rem;
             text-transform: uppercase;
             letter-spacing: 0.05em;
             color: var(--text-primary);
-            margin-bottom: 1.75rem;
+            margin-bottom: 1.25rem;
             display: flex;
             align-items: center;
         }
@@ -94,47 +94,47 @@
             flex-grow: 1;
             height: 1px;
             background: var(--border-color);
-            margin-left: 1.25rem;
+            margin-left: 1rem;
         }
 
         /* --- Project Showcase Cards --- */
         .project-grid {
             display: flex;
             flex-direction: column;
-            gap: 1.5rem;
+            gap: 1rem;
         }
 
         .card {
             background: var(--bg-card);
             border: 1px solid var(--border-color);
             border-radius: 12px;
-            padding: 2rem;
-            transition: all 0.25s ease;
+            padding: 1.75rem;
+            transition: all 0.18s ease;
         }
 
         .card:hover {
             transform: translateY(-3px);
-            border-color: rgba(56, 189, 248, 0.4);
-            box-shadow: 0 10px 30px -15px rgba(0,0,0,0.5);
+            border-color: rgba(2, 132, 199, 0.25);
+            box-shadow: 0 12px 22px -10px rgba(15, 23, 42, 0.06);
         }
 
         .card-meta {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            margin-bottom: 0.75rem;
+            margin-bottom: 0.65rem;
         }
 
         .card-title {
-            font-size: 1.35rem;
-            font-weight: 600;
+            font-size: 1.15rem;
+            font-weight: 650;
         }
 
         .repo-link {
             color: var(--accent-cyan);
             text-decoration: none;
             font-size: 0.9rem;
-            font-weight: 500;
+            font-weight: 600;
         }
 
         .repo-link:hover {
@@ -142,7 +142,7 @@
         }
 
         .tech-pill-container {
-            margin: 1rem 0 1.25rem 0;
+            margin: 0.85rem 0 1rem 0;
             display: flex;
             flex-wrap: wrap;
             gap: 0.5rem;
@@ -153,15 +153,15 @@
             font-weight: 600;
             padding: 0.25rem 0.65rem;
             border-radius: 6px;
-            background: #1e293b;
+            background: #f1f5f9;
             color: var(--text-secondary);
-            border: 1px solid #334155;
+            border: 1px solid #e6eef7;
         }
 
         .pill.prime {
             color: var(--accent-green);
-            background: rgba(52, 211, 153, 0.05);
-            border-color: rgba(52, 211, 153, 0.15);
+            background: rgba(16, 185, 129, 0.06);
+            border-color: rgba(16, 185, 129, 0.12);
         }
 
         .card-desc {
@@ -173,20 +173,20 @@
         .grid-3x {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-            gap: 1.5rem;
+            gap: 1rem;
         }
 
         .toolkit-box {
-            background: rgba(19, 28, 46, 0.4);
+            background: rgba(255,255,255,0.6);
             border: 1px solid var(--border-color);
-            padding: 1.5rem;
+            padding: 1.25rem;
             border-radius: 8px;
         }
 
         .toolkit-box h3 {
             color: var(--accent-cyan);
-            font-size: 1.1rem;
-            margin-bottom: 1rem;
+            font-size: 1.02rem;
+            margin-bottom: 0.75rem;
         }
 
         .toolkit-items {
@@ -196,7 +196,7 @@
         }
 
         .toolkit-items li {
-            margin-bottom: 0.5rem;
+            margin-bottom: 0.45rem;
             display: flex;
             align-items: center;
         }
@@ -210,37 +210,47 @@
         /* --- Action Footers --- */
         .footer-actions {
             display: flex;
-            gap: 1.5rem;
+            gap: 1rem;
             flex-wrap: wrap;
         }
 
         .action-btn {
-            padding: 0.75rem 1.5rem;
+            padding: 0.65rem 1.25rem;
             border-radius: 6px;
             font-size: 0.95rem;
             font-weight: 600;
             text-decoration: none;
-            transition: all 0.2s ease;
+            transition: all 0.15s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
         }
 
         .action-btn.primary {
             background: var(--accent-cyan);
-            color: var(--bg-deep);
+            color: #ffffff;
         }
 
         .action-btn.primary:hover {
-            opacity: 0.9;
+            opacity: 0.95;
             transform: translateY(-1px);
         }
 
         .action-btn.secondary {
             border: 1px solid var(--border-color);
             color: var(--text-primary);
+            background: transparent;
         }
 
         .action-btn.secondary:hover {
-            background: var(--bg-card);
+            background: #f1f5f9;
             border-color: var(--text-secondary);
+        }
+
+        /* responsive tweaks */
+        @media (max-width: 520px) {
+            h1 { font-size: 1.8rem; }
+            .tagline { font-size: 1rem; }
         }
     </style>
 </head>
@@ -278,7 +288,7 @@
                         <span class="pill">Edge-TTS</span>
                     </div>
                     <p class="card-desc">
-                        A secure desktop automation assistant utilizing an asynchronous bridge between structural HTML5 layout interfaces and standard Python runtime mechanics. Features secure, local face recognition access controls ($LBPH$) matched with natural voice synthesis frameworks.
+                        A secure desktop automation assistant utilizing an asynchronous bridge between structural HTML5 layout interfaces and standard Python runtime mechanics. Features secure, local [...]
                     </p>
                 </div>
 
@@ -295,7 +305,23 @@
                         <span class="pill">UI/UX Research</span>
                     </div>
                     <p class="card-desc">
-                        An interactive data analysis workspace assessing multi-device layout stability. Generates clean visual regression curves mapping design consistency metrics against variable display dimensions.
+                        An interactive data analysis workspace assessing multi-device layout stability. Generates clean visual regression curves mapping design consistency metrics against variable dis[...]
+                    </p>
+                </div>
+
+                <!-- All Projects Card -->
+                <div class="card">
+                    <div class="card-meta">
+                        <div class="card-title">All Projects</div>
+                        <a href="https://github.com/harshitrank329?tab=repositories" target="_blank" class="repo-link">View All Projects →</a>
+                    </div>
+                    <div class="tech-pill-container">
+                        <span class="pill">GitHub</span>
+                        <span class="pill">Open Source</span>
+                        <span class="pill">Personal Projects</span>
+                    </div>
+                    <p class="card-desc">
+                        This link leads to a complete list of my repositories on GitHub. Browse web apps, tools, experiments, and utilities — everything I've published is available there.
                     </p>
                 </div>
 
